@@ -1,0 +1,7 @@
+# Wait 60 seconds before connecting using these details, or login to https://console.neo4j.io to validate the Aura Instance is available
+NEO4J_URI=neo4j+s://9cb055f4.databases.neo4j.io
+NEO4J_USERNAME=9cb055f4
+NEO4J_PASSWORD=QyKcHsYQas0rfucJ2-9O7kgnajuakHkSMjXSxz3Tu_g
+NEO4J_DATABASE=9cb055f4
+AURA_INSTANCEID=9cb055f4
+AURA_INSTANCENAME=Fund Flow Tracking

@@ -1,0 +1,8 @@
+product_id,product_name,category,risk_factor
+SAV001,Regular Savings,DEPOSIT,LOW
+SAV002,Women Savings,DEPOSIT,LOW
+CUR001,Current Account,DEPOSIT,MEDIUM
+CUR002,Business Current,DEPOSIT,MEDIUM
+LOAN01,Personal Loan,LOAN,HIGH
+LOAN02,Home Loan,LOAN,HIGH
+FIX001,Fixed Deposit,INVESTMENT,LOW
