@@ -8,4 +8,4 @@ WORKDIR /app/data/demo-graph-data/code
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-CMD ["python", "sync_to_neo4j.py"]
+CMD ["python", "-u", "sync_to_neo4j.py"]
