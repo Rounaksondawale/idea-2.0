@@ -1,0 +1,20 @@
+TGN — Rapid Layering Detection
+=============================================
+
+Threshold: 0.4232
+AUC-ROC: 0.9811
+AUC-PR: 0.9383
+
+Confusion Matrix:
+  TP=15  FP=4
+  FN=0  TN=56
+
+Classification Report:
+                precision    recall  f1-score   support
+
+        normal       1.00      0.93      0.97        60
+rapid_layering       0.79      1.00      0.88        15
+
+      accuracy                           0.95        75
+     macro avg       0.89      0.97      0.92        75
+  weighted avg       0.96      0.95      0.95        75
