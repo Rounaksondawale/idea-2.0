@@ -181,27 +181,44 @@ The graph is **built once** from PostgreSQL via `create_graph.py` and then **kep
 ## 🗂️ Project Structure
 
 ```
-aml-intelligence-system/
+IDEA-2.0/
 │
-├── 📊 Data Generation & Training
-│   ├── LSTM_data_gen.ipynb       # Synthetic fraud sequence generator
-│   ├── train_LSTM.ipynb          # Bi-LSTM model training (Google Colab)
-│   └── train_tgn_layering.ipynb  # TGN model training (Google Colab)
+├── 🏗️ data/demo-graph-data/             # Graph seeding data
+│   ├── code/
+│   │   ├── create_graph.py              # One-time Neo4j graph builder from PostgreSQL
+│   │   ├── sync_to_neo4j.py            # Realtime Supabase → Neo4j CDC sync
+│   │   ├── test_connection.ipynb        # DB connectivity tests
+│   │   └── requirements.txt
+│   └── data/
+│       ├── accounts.csv                 # Bank account records
+│       ├── branchs.csv                  # Branch hierarchy data
+│       ├── customers.csv                # Customer profiles
+│       ├── products.csv                 # Banking products
+│       └── transactions.csv             # Transaction history
 │
-├── 🧪 Testing & Deployment
-│   ├── test_dpy.ipynb            # Supabase + Neo4j connectivity tests
-│   └── test_model_dpy.ipynb      # Live fraud inference with deployed model
+├── 🧠 DL/Categorical LSTM/              # Bi-LSTM sequence classifier
+│   ├── Data/                            # Training sequences
+│   ├── advanced_fraud_bilstm.h5         # Trained Bi-LSTM model (93% accuracy)
+│   ├── fraud_scaler.pkl                 # StandardScaler for inference
+│   ├── train_LSTM.ipynb                 # Model training notebook (Colab)
+│   ├── test_model_dpy.ipynb             # Live inference with Supabase realtime
+│   └── api_server.py                    # FastAPI fraud alert endpoint
 │
-├── 🏗️ Infrastructure
-│   ├── create_graph.py           # One-time Neo4j graph builder from PostgreSQL
-│   └── sync_to_neo4j.py         # Realtime Supabase → Neo4j CDC sync
+├── ♻️ circular trip/                    # Money cycle detection engine
+│   └── aml_memory_engine.py             # Streaming flow & cycle tracker
 │
-├── ⚙️ Core Engines
-│   ├── aml_memory_engine.py      # Streaming cycle & flow detection engine
-│   └── api_server.py             # FastAPI fraud alert receiver
+├── 🔄 rapid layering/                   # TGN graph model
+│   ├── code/
+│   │   ├── train_tgn_layering.ipynb     # TGN model training (Colab)
+│   │   ├── test_dpy.ipynb               # Graph query & realtime tests
+│   │   ├── tgn_layering_best.pt         # Best TGN checkpoint (AUC 0.9811)
+│   │   └── tgn_results.txt              # Evaluation metrics
+│   └── data/                            # Layering-specific dataset
 │
-└── 📈 Results
-    └── tgn_results.txt           # TGN model evaluation metrics
+├── 🐳 Dockerfile                        # Container build config
+├── .dockerignore
+├── .env                                 # Environment variables (not committed)
+└── .gitignore
 ```
 
 ---
@@ -218,8 +235,8 @@ aml-intelligence-system/
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/aml-intelligence-system.git
-cd aml-intelligence-system
+git clone https://github.com/your-username/IDEA-2.0.git
+cd IDEA-2.0
 pip install -r requirements.txt
 ```
 
