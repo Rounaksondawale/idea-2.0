@@ -1,3 +1,13 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="FlowNet: AI fund tracking and fraud detection" width="100%">
+
+  **iDEA 2.0 Hackathon · Union Bank of India problem statement · Team Eye_On_You**
+
+  BiLSTM (93% accuracy) · Temporal Graph Network (95% accuracy, 100% recall, 0.98 AUC-ROC) · cycle detection on a live Neo4j graph
+</div>
+
+---
+
 # 🔍 FlowNet — AI-Powered Fund Tracking & Fraud Detection
 
 > **iDEA 2.0 Hackathon · PS3 · Team Eye_On_You**
